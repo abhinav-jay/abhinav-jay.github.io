@@ -6,6 +6,16 @@
 		<script src="script.js" defer></script>
 	</head>
 	<body>
+		<!-- fog effect -->
+		<div class="bigfog"></div>
+		<div class="fog" id="fog1"></div>
+		<div class="fog" id="fog2"></div>
+		<div class="fog" id="fog3"></div>
+		<div class="fog" id="fog4"></div>
+		<div class="fog" id="fog5"></div>
+		<div class="fog" id="fog6"></div>
+		<div class="fog" id="fog7"></div>
+
 		<div id="navbar" class="navbar">
 			<a href="#text1">Text 1</a>
 			<a href="#text2">Text 2</a>
@@ -13,278 +23,359 @@
 			<a href="#text4">Text 4</a>
 			<a href="#text5">Text 5</a>
 			<a href="#text6">Text 6</a>
+			<a onclick="location.reload()">
+				<input type="checkbox"
+				       class="fog-toggle"
+				       id="fogCheckbox"
+				       hidden
+				>
+				<label for="fogCheckbox" class="fog-label">Nebel</label>
+			</a>
+
 			<a class="top" href="#top">Punks</a>
 		</div>
-		<div class="homepage">
+		<div class="homepage" id="homepage">
 			<h1>
 				Die Berliner <br>
 				<span class="gradient-text">Hausbesetzerbewegung</span>
 			</h1>
+			<div class="image">
+			</div>
 		</div>
-		<div class="punk" id="text1">
+		<div class="main" id="text0">
 
-			<!-- cool city skyline kinda thing with wall -->
-			<div id="mauer"></div>
-			<div id="building9">
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-			</div>
-			<div id="building8">
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-			</div>
-			<div id="building7">
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-			</div>
-			<div id="building1">
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
+			<div id="skyline">
+				<!-- cool city skyline kinda thing with wall -->
+				<div id="mauer"></div>
+				<div id="building9">
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+				</div>
+				<div id="building8">
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+				</div>
+				<div id="building7">
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+				</div>
+				<div id="building1">
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+				</div>
+
+				<div id="building2">
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+				</div>
+
+				<div id="kreuzbergstick"></div>
+				<div id="kreuzbergboard"><p>Treptow, DDR</p></div>
+
+				<div id="building3">
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+				</div>
+
+				<div id="building4">
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+				</div>
+
+				<div id="schonebergstick"></div>
+				<div id="schonebergboard"><p>Schöneberg, BRD</p></div>
+
+				<div id="building5">
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+				</div>
+				<div id="building6">
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+					<div class="window"></div>
+				</div>
+				<div id="berlinstick"></div>
+				<div id="berlinboard"><p>Kreuzberg, BRD</p></div>
 			</div>
 
-			<div id="building2">
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
+			<!-- the content -->
+			<div id="text1">
+				<div class="title"><h2 class="onscroll">(1) Text <br>
+					1</h2></div>
+				<!-- <div class="content"> -->
+				<!-- 	<p> -->
+				<!-- 		<span class="onscroll"> -->
+				<!-- 			Während die Berliner Hausbesetzerbewegung in der 80er Jahre, -->
+				<!-- 			der leerstende Häuser waren ein Symbol der Rebellion, -->
+				<!-- 			der Selbstverwaltung und eines ganz neuen Lebensgefühls. -->
+				<!-- 		</span> -->
+				<!-- 		<span class="onscroll"> -->
+				<!-- 			Dieses Bewegung von dem Jungen war gegen Wohnungsort und Speißbürgertum. -->
+				<!-- 			Sie haben für immer das Gesicht Berlins geprägt. -->
+				<!-- 			Diesen Jungen machten wilden Partys und politischen demonstrationen. -->
+				<!-- 		</span> -->
+				<!-- 		<span class="onscroll"> -->
+				<!-- 			Dieses Bewegung war in den später 70er and früher 80er Jahren. -->
+				<!-- 			Leere Häusen waren eine Ort für neue Ideen und traümen. -->
+				<!-- 			Kreuzberg und Schöneberg waren der Epizenter der Bewegung. -->
+				<!-- 			Es war eine Reaktion auf die Stadtenwicklungspolitik. -->
+				<!-- 			Der Junger manchen Straßenschlachten mit der Polizei. -->
+				<!-- 		</span> -->
+				<!-- 	</p> -->
+				<!-- </div> -->
 			</div>
-
-			<div id="kreuzbergstick"></div>
-			<div id="kreuzbergboard"><p>Treptow, DDR</p></div>
-
-			<div id="building3">
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-			</div>
-
-			<div id="building4">
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-			</div>
-
-			<div id="schonebergstick"></div>
-			<div id="schonebergboard"><p>Schöneberg, BRD</p></div>
-
-			<div id="building5">
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-			</div>
-			<div id="building6">
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-				<div class="window"></div>
-			</div>
-			<div id="berlinstick"></div>
-			<div id="berlinboard"><p>Kreuzberg, BRD</p></div>
-
-			<!-- <div class="title"></div> -->
-			<!-- <div class="content"></div> -->
-			<!-- </div> -->
-			<!-- <div class="punk" id="text2"> -->
-			<!-- 	<div class="title"></div> -->
-			<!-- 	<div class="content"></div> -->
-			<!-- </div> -->
 			<!-- <div class="punk" id="text3"> -->
+			<!-- <div class="onscroll"> -->
+			<!-- 	<div class="onscroll line right"></div> -->
+			<!-- 	<div class="onscroll line left"></div> -->
+			<!-- </div> -->
 			<div id="text3">
-				<div class="title"><h2>(3) Die Berliner <br>
+				<div class="title"><h2 class="onscroll">(3) Die Berliner <br>
 					Hausbesetzerbewegung</h2></div>
 				<div class="content">
 					<p>
-						Während die Berliner Hausbesetzerbewegung in der 80er Jahre, der leerstende Häuser waren ein Symbol der Rebellion, der Selbstverwaltung und eines ganz neuen Lebensgefühls. Dieses Bewegung von dem Jungen war gegen Wohnungsort und Speißbürgertum. Sie haben für immer das Gesicht Berlins geprägt. Diesen Jungen machten wilden Partys und politischen demonstrationen. Dieses Bewegung war in den später 70er and früher 80er Jahren. Leere Häusen waren eine Ort für neue Ideen und traümen. Kreuzberg und Schöneberg waren der Epizenter der Bewegung. Es war eine Reaktion auf die Stadtenwicklungspolitik. Der Junger manchen Straßenschlachten mit der Polizei.
+						<span class="onscroll">
+							Während die Berliner Hausbesetzerbewegung in der 80er Jahre,
+							der leerstende Häuser waren ein Symbol der Rebellion,
+							der Selbstverwaltung und eines ganz neuen Lebensgefühls.
+						</span>
+						<span class="onscroll">
+							Dieses Bewegung von dem Jungen war gegen Wohnungsort und Speißbürgertum.
+							Sie haben für immer das Gesicht Berlins geprägt.
+							Diesen Jungen machten wilden Partys und politischen demonstrationen.
+						</span>
+						<span class="onscroll">
+							Dieses Bewegung war in den später 70er and früher 80er Jahren.
+							Leere Häusen waren eine Ort für neue Ideen und traümen.
+							Kreuzberg und Schöneberg waren der Epizenter der Bewegung.
+							Es war eine Reaktion auf die Stadtenwicklungspolitik.
+							Der Junger manchen Straßenschlachten mit der Polizei.
+						</span>
+					</p>
+				</div>
+			</div>
+			<!-- <div class="onscroll"> -->
+			<!-- 	<div class="onscroll line right"></div> -->
+			<!-- 	<div class="onscroll line left"></div> -->
+			<!-- </div> -->
+			<div id="text5">
+				<div class="title"><h2 class="onscroll">(5) Mehr als nur Dächer dem Kopf<br>
+					- Ein Lebensgefühl</h2></div>
+				<div class="content">
+					<p>
+						<span class="onscroll">
+							Während die Berliner Hausbesetzerbewegung in der 80er Jahre,
+							der leerstende Häuser waren ein Symbol der Rebellion,
+							der Selbstverwaltung und eines ganz neuen Lebensgefühls.
+						</span>
+						<span class="onscroll">
+							Dieses Bewegung von dem Jungen war gegen Wohnungsort und Speißbürgertum.
+							Sie haben für immer das Gesicht Berlins geprägt.
+							Diesen Jungen machten wilden Partys und politischen demonstrationen.
+						</span>
+						<span class="onscroll">
+							Dieses Bewegung war in den später 70er and früher 80er Jahren.
+							Leere Häusen waren eine Ort für neue Ideen und traümen.
+							Kreuzberg und Schöneberg waren der Epizenter der Bewegung.
+							Es war eine Reaktion auf die Stadtenwicklungspolitik.
+							Der Junger manchen Straßenschlachten mit der Polizei.
+						</span>
 					</p>
 				</div>
 			</div>
