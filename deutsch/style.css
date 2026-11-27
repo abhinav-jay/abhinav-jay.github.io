@@ -1,0 +1,312 @@
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	margin: none;
+	background-color: #e8e8e8;
+	font-family: Inter, "Segoe UI", sans-serif;
+	font-size: 5vh;
+}
+
+.homepage {
+	width: 100vw;
+	height: 90vw;
+	text-align: left;
+	/* background: green; */
+	position: sticky;
+	top: 20vh;
+	z-index: -1;
+}
+
+.homepage h1 {
+	padding: 0 10vw;
+	font-family: Inter, "times new roman", serif;
+	font-size: 15vh;
+	font-style: italic;
+}
+
+.navbar {
+	height: 8vh;
+	position: sticky;
+	top: 2vh;
+	z-index: 9999;
+	width: 70vw;
+	background: #e8e8e8aa;
+	backdrop-filter: blur(20px);
+	/* background: linear-gradient(to bottom, #e8e8e8, #e8e8e8, #e8e8e8, #e8e8e8cc, #11111100); */
+	/* width: 80vw; */
+	display: block;
+	padding-left: 2vw;
+	padding-right: 2vw;
+	border-radius: 1vw;
+	margin: auto;
+	transition: all 0.25s ease;
+}
+
+.border {
+	box-shadow:
+	0 8px 32px rgba(0, 0, 0, 0.15),
+	inset 0 1px 1px rgba(255, 255, 255, 0.12);
+	transition: all 0.25s ease;
+}
+
+.navbar a {
+	display: inline-block;
+	color: #555555;
+	margin: 1vh;
+	font-size: 3vh;
+	text-decoration: none;
+	padding: 1vh;
+	border-radius: 1vw;
+	transition: all 0.25s ease;
+}
+
+.navbar a:hover {
+	display: inline-block;
+	transform: translatey(-1px);
+	color: black;
+	margin: 1vh;
+	font-size: 3vh;
+	text-decoration: none;
+	background: #c8c8c8;
+	transition: all 0.25s ease;
+}
+
+.navbar a.top {
+	display: inline-block;
+	color: black;
+	margin: 1vh;
+	font-size: 3vh;
+	text-decoration: none;
+	float: right;
+}
+
+.punk {
+	width: 100vw;
+	margin: auto;
+	min-height: 100vw;
+	padding-bottom: 200px;
+	/* padding: 40px; */
+	/* padding-top: 70vh; */
+	background-color: black;
+	/* border-radius: 50vw 50vw 0px 0px; */
+	z-index: 2;
+	margin-top: -110vh;
+	padding-top: 5vw;
+}
+
+.window {
+	background: #e8e8e8;
+	float: left;
+	margin: 2vh 0 0 2vh;
+	width: 3vh;
+	height: 3vh;
+}
+
+#mauer {
+	float: right;
+	width: 10vh;
+	height: 17vw;
+	background: #212121;
+	margin-top: -22vw;
+	margin-right: 85vh;
+}
+
+#building1 {
+	float: right;
+	width: 17vh;
+	height: 10vw;
+	background: #212121;
+	margin-top: -15vw;
+	margin-right: 4vh;
+	z-index: 1;
+}
+#building2 {
+	float: right;
+	width: 12vh;
+	height: 15vw;
+	background: #212121;
+	margin-top: -20vw;
+	margin-right: 24vh;
+	z-index: 1;
+}
+#building3 {
+	float: right;
+	width: 12vh;
+	height: 15vw;
+	background: #212121;
+	margin-top: -20vw;
+	margin-right: 70vh;
+	z-index: 1;
+}
+#building4 {
+	float: left;
+	width: 17vh;
+	height: 10vw;
+	background: #212121;
+	margin-top: -15vw;
+	margin-left: 50vh;
+	z-index: 1;
+}
+#building5 {
+	float: left;
+	width: 12vh;
+	height: 15vw;
+	background: #212121;
+	margin-top: -20vw;
+	margin-left: 3vh;
+	z-index: 1;
+}
+#building6 {
+	float: left;
+	width: 12vh;
+	height: 15vw;
+	background: #555555;
+	margin-top: -20vw;
+	margin-left: 100vh;
+	z-index: 1;
+}
+#building7 {
+	float: left;
+	width: 72vh;
+	height: 17vw;
+	background: #999999;
+	margin-top: -22vw;
+	margin-left: 33vh;
+	z-index: -1;
+}
+#building8 {
+	float: left;
+	width: 42vh;
+	height: 12vw;
+	background: #bbbbbb;
+	margin-top: -17vw;
+	margin-left: 0vh;
+	z-index: -1;
+}
+#building9 {
+	float: right;
+	width: 72vh;
+	height: 17vw;
+	background: #999999;
+	margin-top: -22vw;
+	margin-left: 0vh;
+	z-index: -1;
+}
+
+#berlinstick {
+	float: right;
+	width: 3vh;
+	height: 5vw;
+	background: #212121;
+	margin-top: -10vw;
+	margin-right: 120vh;
+}
+#berlinboard {
+	font-size: 1.5vw;
+	text-align: center;
+	float: right;
+	width: 23vh;
+	height: 5vw;
+	background: #212121;
+	margin-top: -13vw;
+	margin-right: 110vh;
+	color: white;
+}
+#berlinboard  p {
+	margin: auto;
+	margin-top: 1.5vw;
+}
+
+#kreuzbergstick {
+	float: right;
+	width: 3vh;
+	height: 5vw;
+	background: #212121;
+	margin-top: -10vw;
+	margin-right: 50vh;
+}
+#kreuzbergboard {
+	font-size: 1.5vw;
+	text-align: center;
+	float: right;
+	width: 23vh;
+	height: 5vw;
+	background: #212121;
+	margin-top: -13vw;
+	margin-right: 40vh;
+	color: white;
+}
+#kreuzbergboard  p {
+	margin: auto;
+	margin-top: 1.5vw;
+}
+
+#schonebergstick {
+	float: left;
+	width: 3vh;
+	height: 5vw;
+	background: #212121;
+	margin-top: -10vw;
+	margin-left: 30vh;
+}
+#schonebergboard {
+	font-size: 1.5vw;
+	text-align: center;
+	float: left;
+	width: 23vh;
+	height: 5vw;
+	background: #212121;
+	margin-top: -13vw;
+	margin-left: 20vh;
+	color: white;
+}
+#schonebergboard  p {
+	margin: auto;
+	margin-top: 0.7vw;
+}
+
+.punk div.title {
+	text-align: center;
+}
+
+.punk div.content {
+	width: 80vw;
+	margin: auto;
+}
+
+#text1 {
+	background: #212121;
+	color: #e8e8e8;
+}
+
+#text2 {
+	background: #e8e8e8;
+	color: #212121;
+}
+#text3 {
+	background: #212121;
+	color: #e8e8e8;
+}
+#text4 {
+	background: #e8e8e8;
+	color: #212121;
+}
+#text5 {
+	background: #212121;
+	color: #e8e8e8;
+}
+#text6 {
+	background: #e8e8e8;
+	color: #212121;
+}
+
+.gradient-text {
+	color: var(--accent);
+	background: linear-gradient(90deg, #555555, #333333, #111111);
+	background-clip: text;
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+	text-decoration: underline;
+}
