@@ -154,3 +154,17 @@ interactiveElements.forEach((element) => {
 		cursor.classList.remove("active");
 	});
 });
+
+const element = document.querySelector(".house");
+const houseRight = document.getElementById("houseright");
+
+element.addEventListener("mouseenter", () => {
+	houseRight.classList.add("big");
+	// document.querySelector("#houseright p").classList.add("border");
+	document.querySelector(".dollar").classList.add("big");
+});
+element.addEventListener("mouseleave", () => {
+	houseRight.classList.remove("big");
+	// document.querySelector("#houseright p").classList.remove("border");
+	document.querySelector(".dollar").classList.remove("big");
+});

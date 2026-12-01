@@ -747,4 +747,117 @@ body {
 	background: none;
 }
 
+.house {
+	width: 70vh;
+	height: 70vh;
+	background: #e8dfc9;
+	clip-path: polygon(
+		0% 40%,
+		50% 0%,
+		100% 40%,
+		90% 40%,
+		90% 100%,
+		57% 100%,
+		57% 70%,
+		57% 70%,
+		57% 100%,
+		10% 100%,
+		10% 40%
+	);
+	align-items: center;
+	text-align: center;
+	display: inline-flex;
+	transition: clip-path 0.25s ease-in;
+}
 
+.house:hover {
+	clip-path: polygon(
+		0% 40%,
+		50% 0%,
+		100% 40%,
+		90% 40%,
+		90% 100%,
+		57% 100%,
+		57% 70%,
+		43% 70%,
+		43% 100%,
+		10% 100%,
+		10% 40%
+	);
+}
+
+.housewindow {
+	margin-left: 30vh;
+	top: 50vh;
+	height: 10vh;
+	width: 10vh;
+	background: #212121;
+	border-radius: 50%;
+	/* display: flex; */
+}
+
+.windowLineVert {
+	width: 1vh;
+	height: 10vh;
+	margin-left: 4.5vh;
+	background: #e8dfc9;
+	position: absolute;
+}
+
+.windowLineHori {
+	height: 1vh;
+	width: 10vh;
+	margin-top: 4.5vh;
+	background: #e8dfc9;
+	position: absolute;
+}
+
+#houseright {
+	height: 80vh;
+	top: 20vh;
+	font-size: 4vh;
+	width: 45%;
+	float: right;
+	transition: all 0.5s ease;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+
+}
+#houseright.big {
+	font-size: 5vh;
+	width: 45%;
+	float: right;
+	transition: all 0.5s ease;
+}
+#houseright .container p {
+	padding: 2vh;
+	border-radius: 5vh;
+	display: block;
+}
+
+#houseright .container .dollar {
+	text-align: center;
+	margin-top: 0;
+	font-size: 0;
+	color: green;
+	border-radius: 5vh;
+	transition: all 0.5s ease;
+}
+
+#houseright .container .dollar.big {
+	font-size: 20vh;
+	transition: all 0.5s ease;
+}
+
+.left {
+	width: 45%;
+	float: left;
+}
+
+.title {
+	text-align: center;
+	margin-bottom: 10vh;
+	font-size: 10vh;
+	text-decoration: bold;
+}
