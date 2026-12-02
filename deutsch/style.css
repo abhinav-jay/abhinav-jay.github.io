@@ -617,6 +617,7 @@ body {
 	-webkit-background-clip: text;
 	-webkit-text-fill-color: transparent;
 	text-decoration: underline;
+	transition: all 0.25s ease;
 }
 
 
@@ -855,9 +856,86 @@ body {
 	float: left;
 }
 
+.right {
+	width: 45%;
+	float: right;
+}
+
 .title {
 	text-align: center;
 	margin-bottom: 10vh;
 	font-size: 10vh;
 	text-decoration: bold;
 }
+
+.emptyBuilding {
+	float: right;
+	width: 50vh;
+	height: 70vh;
+	background: #e8dfc9;
+	clip-path: polygon(
+		0% 0%,
+		100% 0%,
+		100% 100%,
+		60% 100%,
+		60% 70%,
+		60% 70%,
+		60% 100%,
+		0% 100%
+	);
+	z-index: 1;
+	transition: all 0.25s ease-in;
+}
+
+.emptyBuilding:hover {
+	clip-path: polygon(
+		00% 0%,
+		100% 0%,
+		100% 100%,
+		60% 100%,
+		60% 70%,
+		40% 70%,
+		40% 100%,
+		0% 100%
+	);
+	transition: all 0.25s ease-in;
+}
+
+#emptyBuildingRight .container .dollar {
+	text-align: center;
+	margin-top: 0;
+	font-size: 0;
+	color: green;
+	border-radius: 5vh;
+	transition: all 0.5s ease;
+}
+
+#emptyBuildingRight .container .dollar.big {
+	font-size: 8vh;
+	transition: all 0.5s ease;
+}
+
+.emptyBuilding .window {
+	background: #212121;
+	float: left;
+	margin: 2vh 0 0 2vh;
+	width: 10vh;
+	height: 10vh;
+}
+
+.kreuzbergSign {
+	float: left;
+	background: #e8dfc9;
+	border: 2vh solid black;
+	color: #212121;
+	border-radius: 2vh;
+	font-size: 7vh;
+	transition: all 0.25s ease;
+	padding: 2vh;
+}
+
+.kreuzbergSign:hover {
+	font-size: 10vh;
+	transition: all 0.25s ease;
+}
+

@@ -161,10 +161,36 @@ const houseRight = document.getElementById("houseright");
 element.addEventListener("mouseenter", () => {
 	houseRight.classList.add("big");
 	// document.querySelector("#houseright p").classList.add("border");
-	document.querySelector(".dollar").classList.add("big");
+	document.querySelector("#houseright .container .dollar").classList.add("big");
 });
 element.addEventListener("mouseleave", () => {
 	houseRight.classList.remove("big");
 	// document.querySelector("#houseright p").classList.remove("border");
-	document.querySelector(".dollar").classList.remove("big");
+	document.querySelector("#houseright .container .dollar").classList.remove("big");
+});
+
+
+const building = document.querySelector(".emptyBuilding");
+const buildingright = document.getElementById("emptyBuildingRight");
+
+building.addEventListener("mouseenter", () => {
+	buildingright.classList.add("big");
+	document.querySelector("#emptyBuildingRight .container .dollar").classList.add("big");
+});
+building.addEventListener("mouseleave", () => {
+	buildingright.classList.remove("big");
+	document.querySelector("#emptyBuildingRight .container .dollar").classList.remove("big");
+});
+
+
+const sign = document.querySelector(".kreuzbergSign");
+const signright = document.getElementById("kreuzbergSignRight");
+
+sign.addEventListener("mouseenter", () => {
+	signright.classList.add("big");
+	document.querySelector(".kreuzbergSign div").classList.add("gradient-text");
+});
+sign.addEventListener("mouseleave", () => {
+	signright.classList.remove("big");
+	document.querySelector(".kreuzbergSign div").classList.remove("gradient-text");
 });
